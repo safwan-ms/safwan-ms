@@ -9,7 +9,7 @@
   
 - 👨‍💻 All of my projects are available at [Portfolio](https://safwax-portfolio.vercel.app)
 
-- 💬 Ask me about **MERN Stack**
+- 💬 Ask me about **Full Stack Engineering**
 
 - 📫 How to reach me: **safwan.anasms@gmail.com**
 
